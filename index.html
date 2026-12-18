@@ -21,7 +21,17 @@
       left: 16px;
       font-size: 15pt;
       color: #fff;
+    }
+    .contact a {
+      color: #fff;
       text-decoration: none;
+    }
+    .contact a:hover {
+      text-decoration: underline;
+    }
+    .contact .sep {
+      margin: 0 10px;
+      opacity: 0.6;
     }
     .signin {
       display: inline-block;
@@ -38,7 +48,11 @@
   </style>
 </head>
 <body>
-  <a class="contact" href="mailto:contact@andrewflemming.com">✉️ contact@andrewflemming.com</a>
+  <div class="contact">
+    <a href="mailto:contact@andrewflemming.com">✉️ contact@andrewflemming.com</a>
+    <span class="sep">|</span>
+    <a href="https://www.linkedin.com/in/andrewflemming" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
   <a class="signin" href="https://account.proton.me/mail">Sign In</a>
 </body>
 </html>
